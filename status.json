@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T07:04:57.955Z",
-  "runId": "48007505267",
+  "generatedAt": "2026-12-08T19:27:13.355Z",
+  "runId": "48142153546",
   "overall": "operational",
   "monitors": [
     {
@@ -9,9 +9,9 @@
       "name": "Website",
       "group": "Main",
       "status": "operational",
-      "ms": 58,
+      "ms": 52,
       "reason": null,
-      "lastCheckedAt": "2026-12-08T07:04:57.955Z",
+      "lastCheckedAt": "2026-12-08T19:27:13.355Z",
       "since": "2026-08-01T08:38:56.625Z",
       "openIncident": null
     },
@@ -20,9 +20,9 @@
       "name": "Website (content check)",
       "group": "Main",
       "status": "operational",
-      "ms": 47,
+      "ms": 45,
       "reason": null,
-      "lastCheckedAt": "2026-12-08T07:04:57.955Z",
+      "lastCheckedAt": "2026-12-08T19:27:13.355Z",
       "since": "2026-08-01T08:38:56.625Z",
       "openIncident": null
     }
